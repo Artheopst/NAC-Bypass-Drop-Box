@@ -2,6 +2,8 @@
 > **Drop box autonome basée sur Raspberry Pi pour le contournement NAC (Network Access Control) en pentest physique.**
 > 
 > *Le Pi se branche entre un poste autorisé et le switch, apprend son identité réseau, puis devient invisible en se faisant passer pour la victime au niveau L2/L3.*
+
+Basé sur le repo github (https://github.com/NeCr00/NAC-Bypass)
 ---
 📋 Table des matières
 Architecture
