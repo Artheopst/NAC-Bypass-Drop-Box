@@ -22,13 +22,13 @@ Avertissement légal
 │   Gateway   │◄────►│   Switch    │◄────►│    Pi       │◄────►│  Workstation│
 │192.168.1.254│      │   (NAC)     │ eth0 │  Kali ARM64 │ eth1 │  (Victime)  │
 └─────────────┘      └─────────────┘      └──────┬──────┘      └─────────────┘
-                                                  │
-                                                  │ wlan0
-                                                  ▼
-                                           ┌─────────────┐
-                                           │   VPS /     │
-                                           │  Tailscale  │
-                                           └─────────────┘
+                                                 │
+                                                 │ wlan0
+                                                 ▼
+                                          ┌─────────────┐
+                                          │   VPS /     │
+                                          │  Tailscale  │
+                                          └─────────────┘
 ```
 Flux de données
 Phase d'apprentissage : le Pi crée un bridge temporaire `nacbr0` et écoute le trafic de la victime pour apprendre sa MAC, son IP et celles de la gateway.
