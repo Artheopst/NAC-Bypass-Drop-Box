@@ -1,5 +1,6 @@
 NAC Bypass Drop Box
 Overview
+---
 This project is an adapted fork of the NAC-Bypass tool by NeCr00, enhanced with an embedded watchdog kill-switch and packaged as a fully autonomous physical drop box for authorized red team operations.
 The core principle remains identical to the original implementation: a Raspberry Pi is placed between an authenticated workstation and a network switch. The bridge forwards all traffic transparently, while the attacker host masquerades as the authenticated device at Layer 2 (MAC) and Layer 3 (IP) to bypass Network Access Control (NAC) mechanisms.
 The main additions to the original work are:
@@ -8,6 +9,7 @@ Tailscale + reverse SSH dual-channel management access
 Systemd auto-start on link detection
 Stealth hardening (LEDs, hostname, HDMI)
 Pre-installed tooling (nmap, netexec, impacket, ligolo-ng)
+---
 ---
 Requirements
 The basic requirement for an NAC bypass is access to a device that has already been authenticated. This device is used to log into the network and then smuggle in network packages from a different device. This involves placing the attacker's system between the network switch and the authenticated device. One way to do this is with a Raspberry Pi and two network adapters.
